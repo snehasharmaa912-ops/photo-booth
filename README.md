@@ -23,7 +23,3 @@ Use Chrome or Safari. The camera or downloads may not work inside Instagram's bu
 ## Privacy
 
 Photos are processed in your browser and are not uploaded by this app. Saved strips stay on your device. Fonts and the GIF library load from public CDNs.
-
-## Run it yourself
-
-Upload `index.html` to a repository, then enable **Settings → Pages → Deploy from a branch** (`main`, `/ (root)`).
